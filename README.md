@@ -1,8 +1,8 @@
 # How Many Tabs Do You Have Open?
 
-[![make.fun rank](https://make.fun/badge/u-danu-how-many-tabs-do-you-have-open-d86e783d.svg)](https://make.fun/bounty/u-danu-how-many-tabs-do-you-have-open-d86e783d)
-[![make.fun reward](https://make.fun/badge/u-danu-how-many-tabs-do-you-have-open-d86e783d.svg)](https://make.fun/bounty/u-danu-how-many-tabs-do-you-have-open-d86e783d)
-[![make.fun bounty](https://make.fun/badge/u-danu-how-many-tabs-do-you-have-open-d86e783d.svg)](https://make.fun/bounty/u-danu-how-many-tabs-do-you-have-open-d86e783d)
+[![make.fun](https://make.fun/badge/u-danu-how-many-tabs-do-you-have-open-d86e783d.svg)](https://make.fun/bounty/u-danu-how-many-tabs-do-you-have-open-d86e783d)
+[![Rank](https://make.fun/badge/u-danu-how-many-tabs-do-you-have-open-d86e783d/1hjhgjsea-wq/makefun-how-many-tabs-20261126/rank.svg)](https://make.fun/bounty/u-danu-how-many-tabs-do-you-have-open-d86e783d)
+[![Reward](https://make.fun/badge/u-danu-how-many-tabs-do-you-have-open-d86e783d/1hjhgjsea-wq/makefun-how-many-tabs-20261126/reward.svg)](https://make.fun/bounty/u-danu-how-many-tabs-do-you-have-open-d86e783d)
 
 Entry for the make.fun bounty
 [How Many Tabs Do You Have Open?](https://make.fun/bounty/u-danu-how-many-tabs-do-you-have-open-d86e783d)
